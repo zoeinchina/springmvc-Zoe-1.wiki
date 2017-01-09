@@ -29,3 +29,42 @@
  SQL中的UNION 与UNION ALL的区别是，前者会去除重复的条目，后者会仍旧保留。<br/>
   a. UNION ：`SQL Statement1 UNION SQL Statement2`<br/>
   b. UNION ALL： `SQL Statement1 UNION ALL SQL Statement2`<br/>
+
+例子：   <br/>
+<br/>
+-------------------------------------------------<br/>
+  a表     id   name     b表     id   job   parent_id   <br/>
+              1   张3                   1     23     1   <br/>
+              2   李四                 2     34     2   <br/>
+              3   王武                 3     34     4       <br/>
+  a.id同parent_id   存在关系   <br/>
+<br/>
+--------------------------------------------------    <br/>
+ 1） 内连接   
+<br/>  `select   a.*,b.*   from   a   inner   join   b     on   a.id=b.parent_id`       
+<br/>  结果是     
+<br/>  1   张3                   1     23     1   
+<br/>  2   李四                  2     34     2   
+<br/>
+<br/>  2）左连接   
+<br/>  `select   a.*,b.*   from   a   left   join   b     on   a.id=b.parent_id`       
+<br/>  结果是     
+<br/>  1   张3                   1     23     1   
+<br/>  2   李四                  2     34     2   
+<br/>  3   王武                  null   
+<br/>
+<br/> 3） 右连接   
+<br/>  `select   a.*,b.*   from   a   right   join   b     on   a.id=b.parent_id`       
+<br/>  结果是     
+<br/>  1   张3                   1     23     1   
+<br/>  2   李四                  2     34     2   
+<br/>  null                       3     34     4   
+<br/>    
+<br/> 4） 完全连接   
+<br/>  `select   a.*,b.*   from   a   full   join   b     on   a.id=b.parent_id`
+<br/>
+<br/>  结果是     
+<br/>  1   张3                  1     23     1   
+<br/>  2   李四                 2     34     2   
+<br/>  null               　　  3     34     4   
+<br/>  3   王武                 null
