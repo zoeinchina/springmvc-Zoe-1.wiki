@@ -1,5 +1,5 @@
 1.
- SQL中的各种JOIN， SQL中的连接可以分为内连接，外连接，以及交叉连接(即是笛卡尔积)
+ SQL中的各种JOIN， SQL中的连接可以分为内连接，外连接，以及交叉连接(即是笛卡尔积)<br/>
  a. 交叉连接 CROSS JOIN:
   如果不带WHERE条件子句，它将会返回被连接的两个表的笛卡尔积，返回结果的行数等于两个表行数的乘积； 举例
   SELECT * FROM table1 CROSS JOIN table2 等同于
