@@ -16,17 +16,17 @@
 
 7. 在/.ssh 文件夹中新加config 文件（没有后缀名），并添加如下配置：
 
-    `#github configuration
-Host github.com
-    HostName github.ibm.com
-    IdentityFile ~/.ssh/id_rsa
-    User youremailforgithub@xxx.com
-	
-#gitoschina configuration
-Host git.oschina.net
-    HostName git.oschina.net
-    IdentityFile ~/.ssh/gitOSChina/id_rsa
-    User youremailforgitoschina@xxx.com`
+    #github configuration
+    Host github.com
+        HostName github.ibm.com
+        IdentityFile ~/.ssh/id_rsa
+        User youremailforgithub@xxx.com
+	    
+    #gitoschina configuration
+    Host git.oschina.net
+        HostName git.oschina.net
+        IdentityFile ~/.ssh/gitOSChina/id_rsa
+        User youremailforgitoschina@xxx.com
 
 8. 验证
 `ssh -t git@github.com`
