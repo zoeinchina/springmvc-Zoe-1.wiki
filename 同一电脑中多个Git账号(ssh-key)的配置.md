@@ -1,14 +1,14 @@
 以Github和OSChina为例
 
 1. 创建第一个密钥
-#ssh-keygen -t rsa -C "******@***.***"
+ssh-keygen -t rsa -C "******@***.***"
 
 2. 连续三次回车，默认保存ssh key 密钥到/.ssh 文件夹中
 
 3. 将密钥内容(.pub文件)添加到github 服务器的SSH配置中
 
 4. 新建文件夹gitOSChina，并创建第二个密钥
-#ssh-keygen -t rsa -C "******@***.***"
+ssh-keygen -t rsa -C "******@***.***"
 
 5. 保存ssh key 密钥到/.ssh/gitOSChina 文件夹中
 
