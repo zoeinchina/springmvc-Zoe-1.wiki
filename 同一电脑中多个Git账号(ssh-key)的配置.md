@@ -15,7 +15,8 @@
 6. 将密钥内容(.pub文件)添加到gitOSChina 服务器的SSH配置中
 
 7. 在/.ssh 文件夹中新加config 文件（没有后缀名），并添加如下配置：
-`#github configuration
+
+    `#github configuration
 Host github.com
     HostName github.ibm.com
     IdentityFile ~/.ssh/id_rsa
